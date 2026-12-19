@@ -1,0 +1,12 @@
+.page {
+	&_news {
+		@include adaptiveValue('padding-block-start', 100, 60);
+		@include adaptiveValue('padding-block-end', 80, 40);
+
+		& .blockhead {
+			&__title {
+				max-width: 1200px;
+			}
+		}
+	}
+}

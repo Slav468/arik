@@ -1,0 +1,16 @@
+.page {
+	&_contacts {
+		@include adaptiveValue('padding-block-start', 100, 60);
+		@include adaptiveValue('padding-block-end', 80, 40);
+
+		& .showcase {
+			&-aside {
+				flex: 1 1 50%;
+			}
+
+			&-main {
+				flex: 1 1 50%;
+			}
+		}
+	}
+}

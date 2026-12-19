@@ -1,0 +1,14 @@
+.previews {
+	&__content {
+		display: flex;
+		flex-direction: column;
+
+		@include adaptiveValue('gap', 32, 16);
+
+		& .title {
+			&__container {
+				max-width: 1630px;
+			}
+		}
+	}
+}

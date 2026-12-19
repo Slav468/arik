@@ -1,0 +1,229 @@
+.showcase {
+	// .showcase__container
+	&__container {
+		display: flex;
+
+		@include adaptiveValue('gap', 80, 24);
+
+		@media (max-width: toEm($tablet)) {
+			flex-direction: column;
+		}
+	}
+
+	&-aside {
+		flex: 1 1 39%;
+		position: relative;
+		display: flex;
+		justify-content: center;
+		background-color: var(--background-default);
+
+		@media (max-width: toEm($tablet)) {
+			align-items: center;
+		}
+
+		// .showcase-aside__img
+		&__img {
+			position: sticky;
+			top: 90px;
+			display: flex;
+			justify-content: center;
+			align-items: center;
+			width: 100%;
+			height: fit-content;
+			background-color: var(--background-default);
+
+			& img {
+				display: flex;
+				aspect-ratio: 520 / 590;
+				width: 100%;
+				max-width: 520px;
+				object-fit: contain;
+				mix-blend-mode: lighten;
+
+				@media (max-width: toEm($tablet)) {
+					aspect-ratio: 390 / 390;
+					max-width: 400px;
+				}
+			}
+		}
+	}
+
+	&-main {
+		flex: 1 1 61%;
+		display: flex;
+		flex-direction: column;
+
+		@include adaptiveValue('gap', 132, 60);
+
+		// .showcase-main__heading
+		&__heading {
+			display: flex;
+			flex-direction: column;
+			align-items: flex-start;
+
+			@include adaptiveValue('gap', 64, 32);
+
+			cursor: default;
+
+			@media (max-width: toEm($tablet)) {
+				align-items: center;
+			}
+
+			& .blockhead {
+				&__content {
+					align-items: flex-start;
+					gap: 16px;
+				}
+
+				&__title {
+					text-align: start;
+				}
+
+				&__text {
+					text-align: start;
+				}
+			}
+		}
+	}
+
+	&-content {
+		display: flex;
+		flex-direction: column;
+		justify-content: flex-start;
+		align-items: flex-start;
+		gap: 16px;
+	}
+
+	&-present {
+		display: flex;
+		flex-direction: column;
+		gap: 16px;
+		background: var(--background-muted, rgba(218, 197, 167, 0.05));
+		border: 1px solid var(--border-default, rgba(218, 197, 167, 0.15));
+		border-radius: 2px;
+
+		// .showcase-present__label
+		cursor: default;
+
+		@include adaptiveValue('padding', 48, 24);
+
+		&__label {
+			font-size: 13px;
+			font-weight: 400;
+			line-height: 1.6;
+			letter-spacing: 0.12em;
+			text-transform: uppercase;
+		}
+
+		// .showcase-present__title
+		&__title {
+			font-weight: 300;
+
+			@include adaptiveValue('font-size', 48, 24);
+
+			line-height: 1.1;
+		}
+
+		// .showcase-present__text
+		&__text {
+			font-family: var(--fontChillax);
+			font-size: 16px;
+			font-weight: 400;
+			line-height: 1.8;
+			color: var(--text-muted, rgba(218, 197, 167, 0.6));
+		}
+
+		// .showcase-present__img
+		&__img {
+			position: relative;
+			display: flex;
+
+			&::after {
+				content: '';
+				position: absolute;
+				z-index: 2;
+				top: 0;
+				left: 0;
+				width: 100%;
+				height: 100%;
+				background: url('@img/portfolio/noise.png');
+				pointer-events: none;
+			}
+
+			& img {
+				display: flex;
+				width: 100%;
+				object-fit: cover;
+			}
+		}
+	}
+
+	&-social {
+		display: flex;
+		width: 100%;
+
+		&__list {
+			display: grid;
+			grid-template-columns: repeat(auto-fit, minmax(min(200px, 350px), 1fr));
+			gap: 16px;
+			width: 100%;
+		}
+	}
+
+	&-awards {
+		display: flex;
+		flex-direction: column;
+		gap: 32px;
+		width: 100%;
+		background: var(--background-muted, rgba(218, 197, 167, 0.05));
+		border: 1px solid var(--border-default, rgba(218, 197, 167, 0.15));
+		border-radius: 2px;
+		cursor: default;
+
+		@include adaptiveValue('padding', 48, 24);
+
+		&__label {
+			font-size: 13px;
+			font-weight: 400;
+			line-height: 1.6;
+			letter-spacing: 0.12em;
+			text-transform: uppercase;
+			color: var(--text-muted, rgba(218, 197, 167, 0.6));
+		}
+
+		&__list {
+			display: flex;
+			flex-direction: column;
+			width: 100%;
+		}
+
+		&__item {
+			display: flex;
+			justify-content: space-between;
+			align-items: flex-start;
+			gap: 16px;
+			width: 100%;
+			padding-block: 24px;
+
+			&:not(:last-child) {
+				border-block-end: 2px solid
+					var(--border-default, rgba(218, 197, 167, 0.15));
+			}
+		}
+
+		&__award {
+			font-size: 20px;
+			font-weight: 300;
+			line-height: 1.4;
+			letter-spacing: 0.05em;
+		}
+
+		&__year {
+			font-size: 13px;
+			font-weight: 400;
+			line-height: 1.6;
+			letter-spacing: 0.12em;
+			text-transform: uppercase;
+		}
+	}
+}

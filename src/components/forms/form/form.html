@@ -1,0 +1,46 @@
+<form id='[[id]]' class='form' data-fls-form="dev"
+	data-fls-form-popup="popup-thanks" method="POST" action="#">
+	<div class="form-head">
+		<div class="form-head__label">
+			[[label]]
+		</div>
+		<div class="form-head__title">
+			<h2> [[title]]</h2>
+		</div>
+	</div>
+
+	<div class="form-body">
+
+		<fieldset class="form__field">
+
+			<label class='form__label' for="email">Name</label>
+			<input required type="text" name="form[name]"
+				data-fls-form-errtext="Input your name" placeholder="Name"
+				class="input" id='name' autocomplete='off'>
+
+		</fieldset>
+
+		<fieldset class="form__field">
+
+			<label class='form__label' for="email">email</label>
+			<input required type="email" name="form[email]"
+				data-fls-form-errtext="Input your email" placeholder="E-mail"
+				class="input" id='email' autocomplete='off'>
+
+		</fieldset>
+
+		<fieldset class="form__field">
+
+			<label class='form__label' for="message">message</label>
+			<textarea required data-fls-input data-fls-input-autoheight
+				data-fls-input-autoheight-min="200" autocomplete="off"
+				name="form[message]" placeholder="message"
+				data-fls-form-errtext="Input your message" class="input"
+				id='message'></textarea>
+
+		</fieldset>
+
+		<button type="submit" class=" button button_colored"
+			data-fls-buttons>Send message</button>
+	</div>
+</form>

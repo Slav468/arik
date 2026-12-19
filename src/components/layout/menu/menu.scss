@@ -1,0 +1,179 @@
+.menu {
+	flex-grow: 1;
+	position: relative;
+	z-index: 5;
+	display: flex;
+
+	// .menu__icon
+
+	// .menu__body
+	&__body {
+		@media (max-width: toEm($mobile)) {
+			position: fixed;
+			z-index: 2;
+			top: 0;
+			left: 100%;
+			overflow: auto;
+			width: 100%;
+			height: auto;
+			padding: 70px 15px 30px;
+			background-color: var(--background-muted);
+			transition: left 0.3s;
+
+			@include adaptiveValue('padding-top', 180, 80);
+
+			[data-fls-menu-open] & {
+				left: 0;
+
+				&::before {
+					left: 0;
+				}
+			}
+		}
+	}
+
+	// .menu__list
+	&__list {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: flex-start;
+		gap: 5px 20px;
+
+		@media (max-width: toEm($mobile)) {
+			flex-direction: column;
+			align-items: flex-end;
+		}
+	}
+
+	// .menu__item
+	&__item {
+		position: relative;
+
+		/* text/meta */
+		font-size: 13px;
+		font-weight: 400;
+		line-height: 1.6; /* 20.8px */
+		letter-spacing: 1.5px;
+		text-transform: uppercase;
+		color: var(--text-default);
+
+		&_active {
+			& .menu__link {
+				&::after,
+				&::before {
+					width: 100%;
+				}
+			}
+		}
+	}
+
+	// .menu__link
+	&__link {
+		display: inline-flex;
+		padding: 12px 0;
+
+		&::after {
+			content: '';
+			position: absolute;
+			bottom: 0;
+			left: 0;
+			width: 0;
+			height: 1px;
+			background: var(--text-default);
+
+			@include transition;
+		}
+
+		&::before {
+			content: '';
+			position: absolute;
+			top: 0;
+			right: 0;
+			width: 0;
+			height: 1px;
+			background: var(--text-default);
+
+			@include transition;
+		}
+
+		@media (any-hover: hover) {
+			&:hover {
+				color: var(--text-muted);
+
+				&::after {
+					width: 100%;
+				}
+
+				&::before {
+					width: 100%;
+				}
+			}
+		}
+
+		@media (min-width: toEm($mobile)) {
+			display: flex;
+			justify-content: center;
+		}
+	}
+
+	@media (max-width: toEm($mobile)) {
+		z-index: 2;
+	}
+}
+
+// Burger Icon
+.icon-menu {
+	display: none;
+
+	@media (max-width: toEm($mobile)) {
+		position: relative;
+		z-index: 5;
+		display: block;
+		width: toRem(30);
+		height: toRem(18);
+
+		@media (any-hover: none) {
+			cursor: default;
+		}
+
+		span,
+		&::before,
+		&::after {
+			content: '';
+			position: absolute;
+			right: 0;
+			width: 100%;
+			height: 2px;
+			background-color: var(--text-default);
+			transition: all 0.3s ease 0s;
+		}
+
+		&::before {
+			top: 0;
+		}
+
+		&::after {
+			bottom: 0;
+		}
+
+		span {
+			top: calc(50% - 1px);
+		}
+
+		[data-fls-menu-open] & {
+			span {
+				width: 0;
+			}
+
+			&::before {
+				top: calc(50% - 1px);
+				transform: rotate(-45deg);
+			}
+
+			&::after {
+				bottom: calc(50% - 1px);
+				transform: rotate(45deg);
+			}
+		}
+	}
+}

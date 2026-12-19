@@ -1,0 +1,22 @@
+[
+  {
+    "text": "Clients",
+    "value": "150",
+    "sign": "+"
+  },
+  {
+    "text": "Projects",
+    "value": "300",
+    "sign": "+"
+  },
+  {
+    "text": "Happy Clients",
+    "value": "100",
+    "sign": "%"
+  },
+  {
+    "text": "Followers",
+    "value": "100",
+    "sign": "K"
+  }
+]

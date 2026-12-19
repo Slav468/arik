@@ -1,0 +1,19 @@
+<div class="stats" data-fls-stats>
+  <div class="stats__container">
+
+    <div class="stats__content" data-fls-watcher>
+
+      <fetch url="@components/custom/sections/stats/stats.json">
+        <each loop='item in response'>
+          <div class="stats__item">
+            <div class="stats__text">[[item.text]]</div>
+            <div class="stats__value"><span
+                data-fls-digcounter>[[item.value]]</span>[[item.sign]]
+            </div>
+          </div>
+        </each>
+      </fetch>
+
+    </div>
+  </div>
+</div>

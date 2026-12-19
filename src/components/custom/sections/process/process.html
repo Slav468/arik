@@ -1,0 +1,105 @@
+<section class="process" data-fls-process data-fls-watcher
+  data-fls-watcher-once>
+  <div class="process__container">
+
+    <include src="@components/custom/blockhead/blockhead.html" locals='{
+				"mod":"",
+				"label":"true",
+				"labelText":"The Process",
+				"tag": "h2",
+				"title":"Your Website",
+				"subtitle":"in 5 steps",
+				"text":"Our process ensures that we create a website tailored to your business needs."
+			}'></include>
+
+    <div class="process__content">
+
+      <div class="process__arrow">
+        <svg>
+          <use xlink:href="__spritemap#sprite-arrow-down-light"></use>
+        </svg>
+      </div>
+
+      <div class="process__body">
+        <include src="@components/custom/processitem/processitem.html"
+          locals='{
+            "reverse": "",
+            "step": "2 Hours",
+            "subtitle": "Do we Match?",
+            "title": "Discovery Call",
+            "text": "Before we start, we determine if and how I can help you. What are your requirements for your new website? Why do you need a new website? What goals do you have, and what problems can we solve with a new website?",
+            "elements":{
+              "element1":"We get to know each other better",
+              "element2":"Determine how I can best assist you",
+              "element3":"Understand the goals you have for your website"
+
+            }
+          }'>
+        </include>
+
+        <include src="@components/custom/processitem/processitem.html"
+          locals='{
+            "reverse": "process-item_reverse",
+            "step": "1 Week",
+            "subtitle": "lorem ipsum",
+            "title": "Concept & STrategy",
+            "text": "Together, we develop a strategy that successfully combines your goals with the needs of your target audience. Based on this concept, I create the first wireframes and an interactive prototype. This provides us with a very good impression of the website and the user interface.",
+            "elements":{
+              "element1":"UX Design",
+              "element2":"Wireframes",
+              "element3":"Interactive Prototype"
+            }
+          }'>
+        </include>
+
+        <include src="@components/custom/processitem/processitem.html"
+          locals='{
+            "reverse": "",
+            "step": "1 week",
+            "subtitle": "Some Magic",
+            "title": "web Design",
+            "text": "Now comes the magic. Based on the previously developed concept, I create a high-end screen design perfectly tailored to your brand. A web design that sets you apart from your competition, fits your target audience ideally, and provides an excellent user experience.",
+            "elements":{
+              "element1":"High-end web design tailored to your brand",
+              "element2":"Interactive prototype of the design"
+            }
+          }'>
+        </include>
+
+        <include src="@components/custom/processitem/processitem.html"
+          locals='{
+            "reverse": "process-item_reverse",
+            "step": "2 Weeks",
+            "subtitle": "More Magic",
+            "title": "Development",
+            "text": "In this step, we breathe life into your new high-end design. You will receive a custom-built website using a modular web design system and CMS integration. Animations will add the necessary flair to your site and set you apart from the boring competition.",
+            "elements":{
+              "element1":"Custom framer website",
+              "element2":"Modular web design systems",
+              "element3":"CMS integration"
+
+            }
+          }'>
+        </include>
+
+        <include src="@components/custom/processitem/processitem.html"
+          locals='{
+            "reverse": "",
+            "step": "2 Hours",
+            "subtitle": "ready to go",
+            "title": "WEbsite onboarding",
+            "text": "In a personal Framer workshop, I will show you how to make changes to your new website quickly and easily. Additionally, you will receive personalized Framer video tutorials that you can access at any time. Edit your Framer website without a complicated backend or the need for an additional programmer. It is as simple as that.",
+            "elements":{
+              "element1":"Personal workshop",
+              "element2":"Personalized video tutorials",
+              "element3":"Edit text and images directly on your website"
+            }
+          }'>
+        </include>
+
+
+      </div>
+    </div>
+  </div>
+  </div>
+</section>

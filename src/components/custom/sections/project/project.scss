@@ -1,0 +1,50 @@
+.project {
+	&__content {
+		position: relative;
+		display: flex;
+		flex-wrap: wrap;
+
+		@include adaptiveValue('gap', 96, 16);
+	}
+
+	&-head {
+		flex: 1 1 420px;
+		display: flex;
+		flex-direction: column;
+		gap: 8px;
+		cursor: default;
+
+		@media (min-width: toEm(929)) {
+			position: sticky;
+			top: 90px;
+			height: fit-content;
+		}
+
+		// .project-head__label
+		&__label {
+			font-size: 13px;
+			font-weight: 400;
+			line-height: 1.6;
+			letter-spacing: 0.12em;
+			text-transform: uppercase;
+			color: var(--text-muted, rgba(218, 197, 167, 0.6));
+		}
+
+		// .project-head__title
+		&__title {
+			font-weight: 300;
+
+			@include adaptiveValue('font-size', 48, 28);
+
+			line-height: 1.1;
+		}
+	}
+
+	&-main {
+		flex: 1 1 420px;
+		display: flex;
+		flex-direction: column;
+
+		@include adaptiveValue('gap', 32, 16);
+	}
+}

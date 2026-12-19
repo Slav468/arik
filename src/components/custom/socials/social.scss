@@ -1,0 +1,9 @@
+.social {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 16px;
+
+	&-link {
+		flex: 1 1 250px;
+	}
+}

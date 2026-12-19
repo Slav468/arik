@@ -1,0 +1,27 @@
+.tabs {
+	// .tabs__navigation
+	&__navigation {
+		display: flex;
+	}
+
+	// .tabs__title
+	&__title {
+		padding: 10px 15px;
+		border: 1px solid #eeeeee;
+		border-radius: 5px;
+
+		&.--tab-active {
+			border: 1px solid #000000;
+		}
+	}
+
+	// .tabs__content
+	&__content {
+		padding: 10px 15px;
+		border: 1px solid #eeeeee;
+	}
+
+	// .tabs__body
+	&__body {
+	}
+}

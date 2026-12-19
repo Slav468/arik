@@ -1,0 +1,6 @@
+.page {
+	&_pricing {
+		@include adaptiveValue('padding-block-start', 80, 40);
+		@include adaptiveValue('padding-block-end', 80, 40);
+	}
+}

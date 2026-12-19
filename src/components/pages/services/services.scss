@@ -1,0 +1,6 @@
+.page {
+	&_services {
+		@include adaptiveValue('padding-block-start', 125, 120);
+		@include adaptiveValue('padding-block-end', 80, 40);
+	}
+}

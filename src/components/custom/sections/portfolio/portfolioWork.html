@@ -1,0 +1,52 @@
+<section class="portfolio" data-fls-portfolio data-fls-watcher
+  data-fls-watcher-once>
+  <include src="@components/custom/blockhead/blockhead.html" locals='{
+				"mod":"",
+				"label":"false",
+				"labelText":"",
+				"tag": "h1",
+				"title":"Work",
+				"subtitle":"",
+				"text":"My latest web design projects and see how we can help bring your ideas to life."
+			}'></include>
+  <div class="portfolio__container">
+    <div class="portfolio__content">
+      <include
+        src="@components/custom/elements/portfolioitem/portfolioItem.html"
+        locals='{
+        "imgLink":"#",
+        "imgUrl":"@img/portfolio/portfolio1.png",
+        "title":"Space",
+        "categoryText":"Web design",
+        "categoryLink":"#"
+      }'></include>
+      <include
+        src="@components/custom/elements/portfolioitem/portfolioItem.html"
+        locals='{
+        "imgLink":"#",
+        "imgUrl":"@img/portfolio/portfolio2.png",
+        "title":"Nova",
+        "categoryText":"Web design",
+        "categoryLink":"#"
+      }'></include>
+      <include
+        src="@components/custom/elements/portfolioitem/portfolioItem.html"
+        locals='{
+        "imgLink":"#",
+        "imgUrl":"@img/portfolio/portfolio3.png",
+        "title":"Space",
+        "categoryText":"Web design",
+        "categoryLink":"#"
+      }'></include>
+      <include
+        src="@components/custom/elements/portfolioitem/portfolioItem.html"
+        locals='{
+        "imgLink":"#",
+        "imgUrl":"@img/portfolio/portfolio4.png",
+        "title":"Solar",
+        "categoryText":"Web design",
+        "categoryLink":"#"
+      }'></include>
+    </div>
+  </div>
+</section>

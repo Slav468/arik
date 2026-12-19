@@ -1,0 +1,23 @@
+.talk {
+	&__content {
+		display: flex;
+		padding-block: 16px;
+		background: rgba(218, 197, 167, 0.1);
+		border-radius: 2px;
+	}
+
+	// .talk__item
+	&__item {
+		display: inline-flex;
+
+		/* text/meta */
+		font-size: 13px;
+		font-weight: 400;
+		font-style: normal;
+		line-height: 160%; /* 20.8px */
+		letter-spacing: 1.5px;
+		text-transform: uppercase;
+		user-select: none;
+		margin-inline-end: 32px;
+	}
+}

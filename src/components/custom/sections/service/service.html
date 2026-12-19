@@ -1,0 +1,36 @@
+<section class="service" data-fls-service data-fls-watcher
+  data-fls-watcher-once>
+  <div class="talk" data-fls-talk>
+    <div class="talk__content" data-fls-marquee
+      data-fls-marquee-speed='300' data-fls-marquee-direction='right'>
+      <div class="talk__item">
+        Let’s talk
+      </div>
+      <div class="talk__item talk__item_divider">
+        +++
+      </div>
+    </div>
+  </div>
+  <div class="service__container">
+    <div class="service__content">
+      <include src="@components/custom/blockhead/blockhead.html"
+        locals='{
+        "mod":"",
+        "label":"true",
+        "labelText":"Project in mind?",
+        "tag": "h2",
+        "title":"Let’s make your",
+        "subtitle":"Website shine",
+        "text":"Premium web design, webflow, and SEO services to help your business stand out."
+      }'></include>
+
+      <button type='button' data-fls-buttons
+        class='button button_icon button_colored'>Get in touch
+        <svg>
+          <use xlink:href="__spritemap#sprite-arrow-up-right-light">
+          </use>
+        </svg>
+      </button>
+    </div>
+  </div>
+</section>

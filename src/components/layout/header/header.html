@@ -1,0 +1,37 @@
+<header data-fls-header class="header" data-fls-header-scroll
+	data-fls-header-scroll-show>
+	<div class="header__container">
+		<div class="header__body">
+			<if condition="'[[home]]' === 'true'">
+				<div class="header__logo">
+					<div class="logo">
+						<img class="logo__img" src="@img/logo/logo.svg"
+							alt="Logo">
+					</div>
+				</div>
+			</if>
+			<else>
+				<div class='header__logo'>
+					<a href="/" class="logo">
+						<img class="logo__img" src="@img/logo/logo.svg"
+							alt="Logo">
+					</a>
+				</div>
+			</else>
+
+			<include src="@components/layout/menu/menu.html"
+				locals='{"active":"[[active]]"}'>
+			</include>
+
+			<a href="#" data-fls-buttons class='button button_colored'>
+				Let’s talk
+			</a>
+
+			<button type="button" data-fls-menu class="icon-menu">
+				<span>
+				</span>
+			</button>
+
+		</div>
+	</div>
+</header>

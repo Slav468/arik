@@ -1,0 +1,50 @@
+<div class="office" data-fls-office>
+  <div class="office__container">
+    <div class="office__content">
+
+      <fetch url="@components/custom/sections/office/office.json">
+        <each loop='item in response'>
+
+          <article class="office__item">
+            <div class="office-head">
+              <a href='[[item.labelLink]]' class="office-head__label">
+                [[item.label]]
+              </a>
+              <a href='[[item.titleLink]]' class="office-head__title">
+                <h3>[[item.title]]</h3>
+              </a>
+            </div>
+
+            <div class="office-body">
+              <div class="office-body__img">
+                <img src="@img/office/[[item.imgSrc]]" alt="office">
+              </div>
+
+            </div>
+
+            <div class="office-footer">
+              <each loop='service in [[item.services]]'>
+                <div class="office-footer__item" data-fls-showmore>
+                  <div class="office-footer__service">
+                    [[service.label]]
+                  </div>
+                  <div class="office-footer__text"
+                    data-fls-showmore-content='120'>
+                    [[service.text]]
+                  </div>
+                  <button hidden data-fls-showmore-button="700"
+                    type="button" class="block__more">
+                    <span>Show more</span> <span>Hide</span>
+                  </button>
+                </div>
+              </each>
+            </div>
+
+          </article>
+        </each>
+      </fetch>
+
+    </div>
+  </div>
+
+</div>

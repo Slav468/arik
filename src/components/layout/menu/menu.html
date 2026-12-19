@@ -1,0 +1,27 @@
+<div class="header__menu menu">
+
+	<nav class="menu__body">
+		<ul class="menu__list">
+			<each loop='item in [
+					{"href": "#","anchor": "Services"},
+					{"href": "#","anchor": "Work"},
+					{"href": "#","anchor": "About"},
+					{"href": "#","anchor": "Blog"},
+					{"href": "#","anchor": "Pages"}
+				]'>
+				<if condition="'[[active]]' === '[[item.anchor]]'">
+					<li class="menu__item menu__item_active">
+						<a href="[[item.href]]"
+							class="menu__link">[[item.anchor]]</a>
+					</li>
+				</if>
+				<else>
+					<li class="menu__item">
+						<a href="[[item.href]]"
+							class="menu__link">[[item.anchor]]</a>
+					</li>
+				</else>
+			</each>
+		</ul>
+	</nav>
+</div>

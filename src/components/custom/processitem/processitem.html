@@ -1,0 +1,27 @@
+<div class="process-item [[reverse]]" data-fls-processItem>
+  <div class="process-item__block"></div>
+  <div class="process-item__center">
+    <span class="process-item__line"></span>
+    <span class="process-item__decor"></span>
+    <span class="process-item__line"></span>
+  </div>
+  <div class="process-item__block">
+    <article class="process-card">
+      <div class="process-card__step">[[step]]</div>
+      <div class="process-card__subtitle">[[subtitle]]</div>
+      <h3 class="process-card__title">[[title]]</h3>
+      <p class="process-card__text">
+        [[text]]
+      </p>
+      <ul class="process-card__list">
+        <if condition="'[[elements]]'">
+          <each loop='item in elements'>
+            <li class="process-card__element">
+              [[item]]
+            </li>
+          </each>
+        </if>
+      </ul>
+    </article>
+  </div>
+</div>

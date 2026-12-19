@@ -1,0 +1,83 @@
+@font-face { 
+	font-family: "iconfont"; 
+	font-display: swap;
+	src: url("E://Programming/PROJECTS/arik/src/assets/svgicons/preview/iconfont.woff2?0e94d28a0987ed8c130369ebcd259427") format("woff2"); 
+} 
+[class*="--icon-"]::before{
+	font-family: iconfont; 
+}
+	[class*="--icon-youtube-logo-light"]::before { 
+		content: "\f101"; 
+	} 
+	[class*="--icon-whatsapp-logo-light"]::before { 
+		content: "\f102"; 
+	} 
+	[class*="--icon-twitter-logo-light"]::before { 
+		content: "\f103"; 
+	} 
+	[class*="--icon-twitch-logo-light"]::before { 
+		content: "\f104"; 
+	} 
+	[class*="--icon-tiktok-logo-light"]::before { 
+		content: "\f105"; 
+	} 
+	[class*="--icon-plus-light"]::before { 
+		content: "\f106"; 
+	} 
+	[class*="--icon-pinterest-logo-light"]::before { 
+		content: "\f107"; 
+	} 
+	[class*="--icon-phone-light"]::before { 
+		content: "\f108"; 
+	} 
+	[class*="--icon-minus-light"]::before { 
+		content: "\f109"; 
+	} 
+	[class*="--icon-link-light"]::before { 
+		content: "\f10a"; 
+	} 
+	[class*="--icon-instagram-logo-light"]::before { 
+		content: "\f10b"; 
+	} 
+	[class*="--icon-info-light"]::before { 
+		content: "\f10c"; 
+	} 
+	[class*="--icon-facebook-logo-light"]::before { 
+		content: "\f10d"; 
+	} 
+	[class*="--icon-envelope-simple-light"]::before { 
+		content: "\f10e"; 
+	} 
+	[class*="--icon-dribbble-logo-light"]::before { 
+		content: "\f10f"; 
+	} 
+	[class*="--icon-check-light"]::before { 
+		content: "\f110"; 
+	} 
+	[class*="--icon-behance-logo-light"]::before { 
+		content: "\f111"; 
+	} 
+	[class*="--icon-arrow-up-right-light"]::before { 
+		content: "\f112"; 
+	} 
+	[class*="--icon-arrow-up-light"]::before { 
+		content: "\f113"; 
+	} 
+	[class*="--icon-arrow-up-left-light"]::before { 
+		content: "\f114"; 
+	} 
+	[class*="--icon-arrow-right-light"]::before { 
+		content: "\f115"; 
+	} 
+	[class*="--icon-arrow-left-light"]::before { 
+		content: "\f116"; 
+	} 
+	[class*="--icon-arrow-down-right-light"]::before { 
+		content: "\f117"; 
+	} 
+	[class*="--icon-arrow-down-light"]::before { 
+		content: "\f118"; 
+	} 
+	[class*="--icon-arrow-down-left-light"]::before { 
+		content: "\f119"; 
+	} 

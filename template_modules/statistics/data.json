@@ -1,0 +1,671 @@
+{
+  "statistics": {
+    "sessions": [
+      {
+        "date": "26.05.2025",
+        "start": 1748273543010,
+        "end": 1748278207316
+      },
+      {
+        "date": "26.05.2025",
+        "start": 1748278242418,
+        "end": 1748278242418
+      },
+      {
+        "date": "26.05.2025",
+        "start": 1748281026347,
+        "end": 1748282206889
+      },
+      {
+        "date": "26.05.2025",
+        "start": 1748282243780,
+        "end": 1748284868921
+      },
+      {
+        "date": "26.05.2025",
+        "start": 1748284910994,
+        "end": 1748284910994
+      },
+      {
+        "date": "26.05.2025",
+        "start": 1748285138438,
+        "end": 1748285223556
+      },
+      {
+        "date": "26.05.2025",
+        "start": 1748285232361,
+        "end": 1748285537087
+      },
+      {
+        "date": "26.05.2025",
+        "start": 1748285541446,
+        "end": 1748285541446
+      },
+      {
+        "date": "26.05.2025",
+        "start": 1748286119687,
+        "end": 1748286119687
+      },
+      {
+        "date": "26.05.2025",
+        "start": 1748286422869,
+        "end": 1748288375255
+      },
+      {
+        "date": "26.05.2025",
+        "start": 1748288923313,
+        "end": 1748289620499
+      },
+      {
+        "date": "26.05.2025",
+        "start": 1748289638048,
+        "end": 1748291537049
+      },
+      {
+        "date": "26.05.2025",
+        "start": 1748291542863,
+        "end": 1748292835236
+      },
+      {
+        "date": "27.05.2025",
+        "start": 1748329584777,
+        "end": 1748330034600
+      },
+      {
+        "date": "27.05.2025",
+        "start": 1748330038990,
+        "end": 1748332208718
+      },
+      {
+        "date": "27.05.2025",
+        "start": 1748332214160,
+        "end": 1748341299741
+      },
+      {
+        "date": "30.05.2025",
+        "start": 1748619014670,
+        "end": 1748619014670
+      },
+      {
+        "date": "30.05.2025",
+        "start": 1748619086601,
+        "end": 1748619086601
+      },
+      {
+        "date": "30.05.2025",
+        "start": 1748619174519,
+        "end": 1748619174519
+      },
+      {
+        "date": "30.05.2025",
+        "start": 1748619472532,
+        "end": 1748619472532
+      },
+      {
+        "date": "30.05.2025",
+        "start": 1748619729389,
+        "end": 1748619729389
+      },
+      {
+        "date": "30.05.2025",
+        "start": 1748620139445,
+        "end": 1748620611243
+      },
+      {
+        "date": "30.05.2025",
+        "start": 1748620616194,
+        "end": 1748620616194
+      },
+      {
+        "date": "31.05.2025",
+        "start": 1748641128575,
+        "end": 1748641128575
+      },
+      {
+        "date": "31.05.2025",
+        "start": 1748641169697,
+        "end": 1748641169697
+      },
+      {
+        "date": "31.05.2025",
+        "start": 1748641438527,
+        "end": 1748641438527
+      },
+      {
+        "date": "31.05.2025",
+        "start": 1748641702751,
+        "end": 1748641702751
+      },
+      {
+        "date": "31.05.2025",
+        "start": 1748641839994,
+        "end": 1748641839994
+      },
+      {
+        "date": "31.05.2025",
+        "start": 1748641910546,
+        "end": 1748641910546
+      },
+      {
+        "date": "31.05.2025",
+        "start": 1748641960221,
+        "end": 1748642291194,
+        "type": "build"
+      },
+      {
+        "date": "31.05.2025",
+        "start": 1748642458784,
+        "end": 1748643753001
+      },
+      {
+        "date": "31.05.2025",
+        "start": 1748679770253,
+        "end": 1748696409256
+      },
+      {
+        "date": "31.05.2025",
+        "start": 1748702989481,
+        "end": 1748702989481
+      },
+      {
+        "date": "31.05.2025",
+        "start": 1748703635759,
+        "end": 1748703808984
+      },
+      {
+        "date": "01.06.2025",
+        "start": 1748771852075,
+        "end": 1748771852075
+      },
+      {
+        "date": "01.06.2025",
+        "start": 1748772377210,
+        "end": 1748772377210
+      },
+      {
+        "date": "01.06.2025",
+        "start": 1748772393588,
+        "end": 1748772588741
+      },
+      {
+        "date": "01.06.2025",
+        "start": 1748772592814,
+        "end": 1748772592814
+      },
+      {
+        "date": "01.06.2025",
+        "start": 1748773025855,
+        "end": 1748773658229
+      },
+      {
+        "date": "01.06.2025",
+        "start": 1748804655330,
+        "end": 1748804673700,
+        "type": "build"
+      },
+      {
+        "date": "01.06.2025",
+        "start": 1748804715812,
+        "end": 1748804773635
+      },
+      {
+        "date": "02.06.2025",
+        "start": 1748859166184,
+        "end": 1748859867877
+      },
+      {
+        "date": "02.06.2025",
+        "start": 1748859872867,
+        "end": 1748860032005
+      },
+      {
+        "date": "02.06.2025",
+        "start": 1748860036702,
+        "end": 1748860123827
+      },
+      {
+        "date": "05.06.2025",
+        "start": 1749121060497,
+        "end": 1749121273380
+      },
+      {
+        "date": "24.09.2025",
+        "start": 1758719990536,
+        "end": 1758726042244
+      },
+      {
+        "date": "25.09.2025",
+        "start": 1758789647163,
+        "end": 1758799724112
+      },
+      {
+        "date": "26.09.2025",
+        "start": 1758889009778,
+        "end": 1758899010340
+      },
+      {
+        "date": "26.09.2025",
+        "start": 1758899065617,
+        "end": 1758905793213
+      },
+      {
+        "date": "29.09.2025",
+        "start": 1759131270526,
+        "end": 1759132693403
+      },
+      {
+        "date": "29.09.2025",
+        "start": 1759137145494,
+        "end": 1759138619960
+      },
+      {
+        "date": "30.09.2025",
+        "start": 1759225819938,
+        "end": 1759229275859
+      },
+      {
+        "date": "02.10.2025",
+        "start": 1759406077169,
+        "end": 1759406077169
+      },
+      {
+        "date": "02.10.2025",
+        "start": 1759406088781,
+        "end": 1759416751145
+      },
+      {
+        "date": "03.10.2025",
+        "start": 1759471262524,
+        "end": 1759471262524
+      },
+      {
+        "date": "03.10.2025",
+        "start": 1759471279104,
+        "end": 1759472248542,
+        "type": "build"
+      },
+      {
+        "date": "03.10.2025",
+        "start": 1759474703345,
+        "end": 1759482603290
+      },
+      {
+        "date": "06.10.2025",
+        "start": 1759772680624,
+        "end": 1759773183643
+      },
+      {
+        "date": "07.10.2025",
+        "start": 1759847221808,
+        "end": 1759859526252
+      },
+      {
+        "date": "16.10.2025",
+        "start": 1760608800027,
+        "end": 1760609478211
+      },
+      {
+        "date": "16.10.2025",
+        "start": 1760611691318,
+        "end": 1760611691318
+      },
+      {
+        "date": "16.10.2025",
+        "start": 1760614275579,
+        "end": 1760619708273
+      },
+      {
+        "date": "16.10.2025",
+        "start": 1760619761077,
+        "end": 1760622951270
+      },
+      {
+        "date": "16.10.2025",
+        "start": 1760623016411,
+        "end": 1760623324147
+      },
+      {
+        "date": "16.10.2025",
+        "start": 1760623480685,
+        "end": 1760623500091
+      },
+      {
+        "date": "16.10.2025",
+        "start": 1760623543668,
+        "end": 1760625079368
+      },
+      {
+        "date": "20.10.2025",
+        "start": 1760967521862,
+        "end": 1760977359705
+      },
+      {
+        "date": "21.10.2025",
+        "start": 1761039546369,
+        "end": 1761054917015
+      },
+      {
+        "date": "23.10.2025",
+        "start": 1761203458241,
+        "end": 1761206619273
+      },
+      {
+        "date": "23.10.2025",
+        "start": 1761208065174,
+        "end": 1761221261738
+      },
+      {
+        "date": "24.10.2025",
+        "start": 1761289561893,
+        "end": 1761295245060
+      },
+      {
+        "date": "24.10.2025",
+        "start": 1761295447148,
+        "end": 1761295761944
+      },
+      {
+        "date": "11.11.2025",
+        "start": 1762856962078,
+        "end": 1762856962078
+      },
+      {
+        "date": "11.11.2025",
+        "start": 1762857034874,
+        "end": 1762857034874
+      },
+      {
+        "date": "11.11.2025",
+        "start": 1762857512752,
+        "end": 1762857512752
+      },
+      {
+        "date": "11.11.2025",
+        "start": 1762857558924,
+        "end": 1762857558924
+      },
+      {
+        "date": "11.11.2025",
+        "start": 1762857751065,
+        "end": 1762857751065
+      },
+      {
+        "date": "11.11.2025",
+        "start": 1762858438928,
+        "end": 1762858438928
+      },
+      {
+        "date": "11.11.2025",
+        "start": 1762858516393,
+        "end": 1762858516393
+      },
+      {
+        "date": "11.11.2025",
+        "start": 1762860021718,
+        "end": 1762860021718
+      },
+      {
+        "date": "11.11.2025",
+        "start": 1762862194272,
+        "end": 1762862194272
+      },
+      {
+        "date": "11.11.2025",
+        "start": 1762866327382,
+        "end": 1762866357694
+      },
+      {
+        "date": "17.11.2025",
+        "start": 1763394439979,
+        "end": 1763394678176
+      },
+      {
+        "date": "18.11.2025",
+        "start": 1763459845413,
+        "end": 1763459845413
+      },
+      {
+        "date": "18.11.2025",
+        "start": 1763460547355,
+        "end": 1763466212538
+      },
+      {
+        "date": "18.11.2025",
+        "start": 1763467229162,
+        "end": 1763467310032
+      },
+      {
+        "date": "18.11.2025",
+        "start": 1763478795355,
+        "end": 1763479449516
+      },
+      {
+        "date": "18.11.2025",
+        "start": 1763479543879,
+        "end": 1763479805676
+      },
+      {
+        "date": "18.11.2025",
+        "start": 1763482085401,
+        "end": 1763482262265
+      },
+      {
+        "date": "19.11.2025",
+        "start": 1763552513582,
+        "end": 1763554658020,
+        "type": "build"
+      },
+      {
+        "date": "19.11.2025",
+        "start": 1763554732721,
+        "end": 1763554829464,
+        "type": "build"
+      },
+      {
+        "date": "19.11.2025",
+        "start": 1763554881988,
+        "end": 1779691970317,
+        "type": "build"
+      }
+    ],
+    "files": [
+      "Chillax-Semibold.ttf",
+      "Satoshi-Black.ttf",
+      "Satoshi-BlackItalic.ttf",
+      "Satoshi-BlackItalic.woff2",
+      "Satoshi-BoldItalic.ttf",
+      "Satoshi-BoldItalic.woff2",
+      "Satoshi-Italic.woff2",
+      "Satoshi-Light.ttf",
+      "Satoshi-Light.woff2",
+      "Satoshi-Medium.ttf",
+      "Satoshi-Medium.woff2",
+      "Satoshi-MediumItalic.woff2",
+      "Satoshi-Regular.ttf",
+      "Satoshi-Regular.woff2",
+      "index.html",
+      "settings.scss",
+      "index.scss",
+      "color-palette.scss",
+      "main.html",
+      "inner.html",
+      "home.html",
+      "style.scss",
+      "youtube-logo-light.svg",
+      "twitter-logo-light.svg",
+      "twitch-logo-light.svg",
+      "plus-light.svg",
+      "whatsapp-logo-light.svg",
+      "tiktok-logo-light.svg",
+      "pinterest-logo-light.svg",
+      "phone-light.svg",
+      "minus-light.svg",
+      "link-light.svg",
+      "info-light.svg",
+      "instagram-logo-light.svg",
+      "envelope-simple-light.svg",
+      "dribbble-logo-light.svg",
+      "check-light.svg",
+      "arrow-up-right-light.svg",
+      "behance-logo-light.svg",
+      "arrow-up-light.svg",
+      "arrow-up-left-light.svg",
+      "arrow-right-light.svg",
+      "arrow-left-light.svg",
+      "arrow-down-right-light.svg",
+      "arrow-down-light.svg",
+      "arrow-down-left-light.svg",
+      "acebook-logo-light.svg",
+      "spritemap.scss",
+      "_components.html",
+      "projectpage.html",
+      "iconfont.svg",
+      "iconfont.ttf",
+      "iconfont.woff2",
+      "iconfont.html",
+      "buttons.html",
+      "buttons.scss",
+      "buttonsLink.html",
+      "buttonsLink.scss",
+      "buttonsLink.js",
+      "badge.html",
+      "badge.scss",
+      "mixins.scss",
+      "header.html",
+      "menu.html",
+      "menu.json",
+      "header.scss",
+      "menu.scss",
+      "blockhead.html",
+      "head.html",
+      "blockhead.scss",
+      "hero.html",
+      "hero.scss",
+      "export.zip",
+      "client1.svg",
+      "client2.svg",
+      "client3.svg",
+      "client4.svg",
+      "client5.svg",
+      "client6.svg",
+      "client3svg.svg",
+      "clients.html",
+      "clients.scss",
+      "skills.html",
+      "skill.js",
+      "skill.html",
+      "skills.scss",
+      "skills.js",
+      "skillsitem.html",
+      "home.scss",
+      "portfolio.html",
+      "title.html",
+      "title.scss",
+      "portfolioitem.html",
+      "portfolio.scss",
+      "portfolioitem.scss",
+      "portfolioItem.js",
+      "portfolioItem.scss",
+      "portfolioItem.html",
+      "novaposhta.js",
+      "pricess.js",
+      "process.js",
+      "process.html",
+      "process.scss",
+      "processitem.html",
+      "variables.scss",
+      "processitem.scss",
+      "processItem.js",
+      "processItem.scss",
+      "reviews.html",
+      "reviewsitem.html",
+      "reviewsItem.js",
+      "reviewsitem.scss",
+      "reviewsItem.html",
+      "avatar1.png",
+      "avatar2.png",
+      "avatar3.png",
+      "avatar4.png",
+      "reviewsItem.scss",
+      "reviews.scss",
+      "masonry.scss",
+      "masonry.js",
+      "about.html",
+      "about.scss",
+      "marquee.js",
+      "scroll.scss",
+      "talk.html",
+      "talk.scss",
+      "service.html",
+      "service.scss",
+      "footer.html",
+      "footer.scss",
+      "spollers.scss",
+      "spollers.js",
+      "input.html",
+      "input.js",
+      "services.html",
+      "promo.html",
+      "promo.scss",
+      "services.scss",
+      "stats.html",
+      "stats.json",
+      "stats.scss",
+      "office.html",
+      "office.scss",
+      "office.json",
+      "showcase.html",
+      "showcase.scss",
+      "social.html",
+      "social.scss",
+      "preloader.js",
+      "preloader.scss",
+      "contacts.html",
+      "contacts.scss",
+      "contacts.js",
+      "showcaseForm.html",
+      "form.html",
+      "form.scss",
+      "input.scss",
+      "popup.html",
+      "autoheight.js",
+      "form.js",
+      "work.html",
+      "work.scss",
+      "portfolioWork.html",
+      "case.html",
+      "case.scss",
+      "promoCase.html",
+      "project.html",
+      "project.scss",
+      "spollers.html",
+      "blog.scss",
+      "blog.html",
+      "promoBlog.html",
+      "news.html",
+      "news.scss",
+      "facebook-logo-light.svg",
+      "promoNews.html",
+      "description.html",
+      "description.scss",
+      "conclusion.html",
+      "conclusion.scss",
+      "socials.html",
+      "socials.js",
+      "previews.html",
+      "previews.scss",
+      "pricing.html",
+      "pricing.scss",
+      "promoPricing.html",
+      "faq.html",
+      "faq.scss",
+      "price.html",
+      "price.scss",
+      "app.js",
+      "functions.js",
+      "keyframes.scss",
+      "watcher.js",
+      "extends.scss"
+    ]
+  }
+}

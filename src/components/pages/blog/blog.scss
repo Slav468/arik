@@ -1,0 +1,6 @@
+.page {
+	&_blog {
+		@include adaptiveValue('padding-block-start', 100, 60);
+		@include adaptiveValue('padding-block-end', 80, 40);
+	}
+}

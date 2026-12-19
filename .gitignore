@@ -1,0 +1,11 @@
+node_modules
+dist
+.vscode
+desktop.ini
+ftp.creds.json
+.env
+
+# >>> faif managed block — regenerate with `npm run install:agent`
+.faif/
+.zcode/
+# <<< faif managed block

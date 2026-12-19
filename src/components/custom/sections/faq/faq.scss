@@ -1,0 +1,25 @@
+.faq {
+	& .project {
+		&-head {
+			&__title {
+				& span {
+					font-family: var(--fontGambetta);
+					font-style: italic;
+				}
+			}
+		}
+	}
+
+	& .spollers {
+		&__item {
+			@include adaptiveValue('padding', 32, 16);
+		}
+
+		&__title {
+			font-size: 20px;
+			font-weight: 300;
+			line-height: 1.4;
+			letter-spacing: 0.05em;
+		}
+	}
+}

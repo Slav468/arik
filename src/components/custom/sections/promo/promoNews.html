@@ -1,0 +1,58 @@
+<section class="promo" data-fls-promo data-fls-watcher
+	data-fls-watcher-once>
+	<div class="promo__container">
+		<div class="promo__content">
+			<include src="@components/custom/blockhead/blockhead.html"
+				locals='{
+				"mod":"blockhead_small",
+				"label":"false",
+				"labelText":"label",
+				"tag": "h1",
+				"title":"How to Build a Stunning Website with Framer",
+				"subtitle":"",
+				"text":"Learn how to create an impressive website using Framer with our step-by-step guide." }'>
+			</include>
+
+			<button class="link link_large link_down" data-fls-buttonsLink
+				data-fls-scrollto-header
+				data-fls-scrollto='.description__content'>
+				<span class="link__icon">
+					<svg>
+						<use xlink:href="__spritemap#sprite-arrow-down-light">
+						</use>
+					</svg>
+				</span>
+				<span class="link__text">REad More</span>
+			</button>
+
+			<div class="promo__wrapper">
+				<div class="promo-stages promo-stages_inline">
+					<div class="promo-stages__item">
+						<div class="promo-stages__label">Date</div>
+						<time datetime="2023-08-23"
+							class="promo-stages__value">23rd Aug 2023</time>
+					</div>
+
+					<div class="promo-stages__item">
+						<div class="promo-stages__label">Category</div>
+						<div class="promo-stages__value">
+							<a href='#' class="promo-stages__link">Web Design</a>
+						</div>
+					</div>
+
+					<div class="promo-stages__item">
+						<div class="promo-stages__label">Reading time</div>
+						<div class="promo-stages__value">5 Min</div>
+					</div>
+
+				</div>
+
+				<div class="promo__img promo__img_noise">
+					<img src="@img/newsDetail/newsDetail.png" alt="case"
+						decoding='async' loading='lazy' width='1400' height='900'>
+				</div>
+			</div>
+
+		</div>
+	</div>
+</section>

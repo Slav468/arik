@@ -1,0 +1,59 @@
+// <INPUT>
+// Сніппет (HTML): inp
+input[type='text'],
+input[type='email'],
+input[type='tel'],
+textarea {
+	appearance: none;
+}
+
+.input {
+	display: flex;
+	justify-content: flex-start;
+	align-items: center;
+	background: var(--background-muted, rgba(218, 197, 167, 0.05));
+	border: 1px solid var(--border-default, rgba(218, 197, 167, 0.15));
+	border-radius: 2px;
+	outline: none;
+	caret-color: inherit;
+
+	@include adaptiveValue('padding-block', 16, 8);
+	@include adaptiveValue('padding-inline', 24, 12);
+
+	&.--form-focus {
+		border-color: var(--text-default, rgba(218, 197, 167, 1));
+	}
+
+	&.--form-success {
+		border-color: green;
+	}
+
+	&.--form-error {
+		border-color: red;
+	}
+}
+
+.input[placeholder]:not([data-fls-placeholder-nohiden]) {
+	&::placeholder {
+		font-size: 13px;
+		font-weight: 400;
+		line-height: 1.6;
+		letter-spacing: 0.12em;
+		text-transform: uppercase;
+		color: var(--text-default, rgba(218, 197, 167, 1));
+		transition: opacity 0.3s;
+	}
+
+	&:focus::placeholder {
+		opacity: 0;
+	}
+}
+
+textarea.input {
+	resize: none;
+
+	@include adaptiveValue('padding-block', 16, 8);
+	@include adaptiveValue('padding-inline', 24, 12);
+
+	scrollbar-width: none;
+}

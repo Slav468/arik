@@ -1,0 +1,13 @@
+[data-fls-zoom] {
+	position: relative;
+	overflow: hidden;
+}
+
+[data-fls-zoom-image] {
+	position: absolute;
+	z-index: 5;
+	top: 0;
+	left: 0;
+	max-width: none;
+	pointer-events: none;
+}

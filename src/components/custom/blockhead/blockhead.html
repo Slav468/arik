@@ -1,0 +1,49 @@
+<div data-fls-blockhead class="blockhead [[mod]]">
+  <div class="blockhead__container">
+
+    <div class="blockhead__content">
+      <!-- label -->
+      <if condition="'[[label]]' === 'true'">
+        <div class="blockhead__label">[[labelText]]</div>
+      </if>
+      <!-- title -->
+      <if condition="'[[tag]]' === 'h1'">
+        <h1 class="blockhead__title">[[title]]<br>
+          <span class='blockhead__subtitle'>
+            [[subtitle]]
+          </span>
+        </h1>
+        <!-- text -->
+        <div class="blockhead__text">
+          <p>[[text]]</p>
+        </div>
+      </if>
+
+      <if condition="'[[tag]]' === 'h2'">
+        <h2 class="blockhead__title">[[title]]<br>
+          <span class='blockhead__subtitle'>
+            [[subtitle]]
+          </span>
+        </h2>
+
+        <div class="blockhead__text">
+          <p>[[text]]</p>
+        </div>
+      </if>
+
+      <if condition="'[[tag]]' === 'div'">
+        <div class="blockhead__title">[[title]]<br>
+          <span class='blockhead__subtitle'>
+            [[subtitle]]
+          </span>
+        </div>
+
+        <div class="blockhead__text">
+          <p>[[text]]</p>
+        </div>
+      </if>
+
+    </div>
+
+  </div>
+</div>
