@@ -3,11 +3,11 @@
 	<nav class="menu__body">
 		<ul class="menu__list">
 			<each loop='item in [
-					{"href": "#","anchor": "Services"},
-					{"href": "#","anchor": "Work"},
-					{"href": "#","anchor": "About"},
-					{"href": "#","anchor": "Blog"},
-					{"href": "#","anchor": "Pages"}
+					{"href": "services.html","anchor": "Services"},
+					{"href": "work.html","anchor": "Work"},
+					{"href": "about.html","anchor": "About"},
+					{"href": "blog.html","anchor": "Blog"},
+					{"href": "pricing.html","anchor": "Pricing"}
 				]'>
 				<if condition="'[[active]]' === '[[item.anchor]]'">
 					<li class="menu__item menu__item_active">
